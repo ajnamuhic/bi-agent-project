@@ -1,0 +1,8 @@
+pandas
+psycopg2-binary
+python-dotenv
+PyYAML
+sqlglot
+mcp[cli]
+openai
+tabulate

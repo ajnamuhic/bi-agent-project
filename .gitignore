@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Raw data (not committed)
+data/superstore.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
